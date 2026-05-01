@@ -1,13 +1,13 @@
 const restaurantes = [
   {
     nome: "CrossRoads",
-    nota: 8.5,
-    comida: 9,
-    ambiente: 8,
-    atendimento: 7,
-    custo: 7,
+    nota: 10,
+    comida: 10,
+    ambiente: 9,
+    atendimento: 10,
+    custo: 10,
     comentarioErik: "Melhor Hamburgueria que eu já passei, sensacional",
-    comentarioSabrina: "Amei o ambiente!",
+    comentarioSabrina: "O ambiente é lindo e bem aconchegante. Incrível ter a experiência de ver o seu pedido sendo feito.",
     imagem: "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1000"
   },
   {
