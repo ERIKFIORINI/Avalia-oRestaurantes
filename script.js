@@ -12,13 +12,13 @@ const restaurantes = [
   },
   {
     nome: "Castelo Burguer",
-    nota: 8.5,
-    comida: 9,
-    ambiente: 8,
-    atendimento: 7,
-    custo: 7,
-    comentarioErik: "Uma forma bem boa de relaxar, lanches sensacionais",
-    comentarioSabrina: "Amei o ambiente!",
+    nota: 9.5,
+    comida: 10,
+    ambiente: 7,
+    atendimento: 9,
+    custo: 10,
+    comentarioErik: "Ambiente precisa de melhorias, porém, tem lanches sensacionais",
+    comentarioSabrina: "O lanche é ótimo, mas o ambiente poderia ser melhor, um lugar mais agradável de se estar",
     imagem: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1000"
   }
 ];
