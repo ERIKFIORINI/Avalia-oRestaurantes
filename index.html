@@ -1,27 +1,60 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <title>Avaliação de restaurantes</title>
+
   <link rel="stylesheet" href="style.css" />
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
+
 <body>
 
-  <header>
-    <h1>🍽️ Chef e Chefinha 🍽️</h1>
-    <p>Avaliações sinceras de dois especialistas em restaurantes</p>
-  </header>
+  <!-- MENU LATERAL -->
+  <div id="menu" class="menu">
+    <h2>👤 Quem somos</h2>
 
-  <main id="lista-restaurantes"></main>
+    <p>Erik & Sabrina ❤️</p>
 
-  <div id="modal" class="modal">
-  <div class="modal-content">
-    <span id="fechar">&times;</span>
-    <div id="detalhes"></div>
+    <button onclick="irPagina('sobre.html')">
+      Ver mais
+    </button>
   </div>
-</div>
+
+  <!-- BOTÃO MENU -->
+  <button id="btn-menu">☰</button>
+
+  <!-- SITE -->
+  <div id="conteudo-site">
+
+    <header>
+      <h1>🍽️ Chef e Chefinha 🍽️</h1>
+
+      <p>
+        Avaliações sinceras de dois especialistas em restaurantes
+      </p>
+    </header>
+
+    <main id="lista-restaurantes"></main>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal">
+
+      <div class="modal-content">
+
+        <span id="fechar">&times;</span>
+
+        <div id="detalhes"></div>
+
+      </div>
+
+    </div>
+
+  </div>
 
   <script src="script.js"></script>
+
 </body>
 </html>
